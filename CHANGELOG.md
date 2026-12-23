@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.6.4 - 2026-12-23
+
+### Social crop
+
+- Added an X post size, 1600 × 900 (16:9), labeled in all five interface languages. X does not publish an official in-feed image size; this is the size recommended by published guides
+
+### Interface fixes
+
+- Translated the SVG result labels (paths, nodes, similarity, and SVG size) in all five languages, including the text read by screen readers
+
+### Build
+
+- Added source, style, and layout checks that block new violations, with v1.6.3 as the baseline
+- Updated development-only dependencies (vite, ws, puppeteer-core, zod) to clear security advisories; the libraries shipped in the app are unchanged
+
 ## 1.6.3 - 2026-10-18
 
 ### Interface fixes
