@@ -8,6 +8,7 @@ export const CROP_PRESETS={
   'ig-story':{width:1080,height:1920,label:'Instagram Story / Reels 9:16'},
   'ig-reel-cover':{width:420,height:654,label:'Instagram Reels Cover recommended size 420 × 654'},
   'x-header':{width:1500,height:500,label:'X Header'},
+  'x-post':{width:1600,height:900,label:'X Post 16:9'},
   'youtube-thumb':{width:1280,height:720,label:'YouTube Thumbnail 16:9'},
   'youtube-banner':{width:2560,height:1440,label:'YouTube Channel Banner'},
   'facebook-cover':{width:851,height:315,label:'Facebook Page Cover'},

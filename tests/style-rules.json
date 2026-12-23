@@ -1,0 +1,17 @@
+{
+  "dirs": ["src"],
+  "exclude": [],
+  "radius": {
+    "allow": [0, 8, 12],
+    "percent": [50],
+    "hint": "8px（控制項）、12px（卡片、面板、浮層）、50%（圓形色票）"
+  },
+  "fontSize": {
+    "min": 12,
+    "scale": [12, 13, 14, 15, 17, 18],
+    "freeAbove": 18,
+    "hint": "桌面 18（區塊標題）、14（控制項）、12（欄位名稱、說明）；手機 17、15、13px"
+  },
+  "spacing": { "allow": [0, 4, 8, 12, 16, 20, 24, 32, 40] },
+  "color": { "hint": "--bg、--sheet、--ink、--ink-2、--ink-3、--line、--line-2、--accent、--ok、--over，定義在 src/app.css 開頭" }
+}

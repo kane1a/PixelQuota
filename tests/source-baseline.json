@@ -1,0 +1,14 @@
+{
+ "accepted": [
+  {
+   "date": "2026-12-23",
+   "reason": "2026-12-23 依正式版 v1.6.3 重設，既有違規只擋新增（Kane 同意）",
+   "added": 3
+  }
+ ],
+ "items": {
+  "index.html|控制項|type=\"range\" compareRange": 1,
+  "index.html|控制項|type=\"range\" redactColorHue": 1,
+  "index.html|控制項|type=\"range\" colorHue": 1
+ }
+}
