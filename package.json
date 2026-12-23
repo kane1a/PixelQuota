@@ -9,6 +9,8 @@
     "dev": "vite --host 127.0.0.1",
     "build": "node scripts/build.mjs",
     "preview": "vite preview --host 127.0.0.1",
+    "check": "node tests/source-check.mjs && node --test tests/checks.test.mjs",
+    "check:layout": "node tests/layout-check.mjs",
     "test:model-cache": "node tests/model-cache-policy.mjs",
     "test:privacy": "node tests/privacy.mjs",
     "test:tiff": "node tests/tiff-regressions.mjs",
