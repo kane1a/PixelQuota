@@ -28,8 +28,14 @@ jobs:
       - name: Audit dependencies
         run: npm audit --audit-level=high
 
+      - name: Source and style checks
+        run: npm run check
+
       - name: Build production files
         run: npm run build
+
+      - name: Layout checks
+        run: npm run check:layout
 
       - name: Browser end-to-end tests
         run: npm run test:e2e
