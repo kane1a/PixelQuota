@@ -1,0 +1,6 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "pixelquota",
+  "compatibility_date": "2026-12-24",
+  "assets": { "directory": "./dist" }
+}
