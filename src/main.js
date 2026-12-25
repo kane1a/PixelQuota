@@ -1520,7 +1520,7 @@ function installMotion(){
     const ind=document.createElement('span');ind.className='seg-ind';ind.setAttribute('aria-hidden','true');g.prepend(ind);g.classList.add('has-ind');
     let raf=0;const q=anim=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>place(g,ind,anim));};
     new MutationObserver(()=>q(true)).observe(g,{attributes:true,attributeFilter:['class','hidden'],subtree:true});
-    new ResizeObserver(()=>q(false)).observe(g);q(false);
+    const ro=new ResizeObserver(()=>q(false));[g,...g.querySelectorAll(':scope>button')].forEach(el=>ro.observe(el));q(false);
   });
   const stage=$('comparisonStage');
   if(stage){

@@ -112,6 +112,8 @@ export async function check(file, shots) {
       const page = await browser.newPage();
       page.on('pageerror', (e) => errors.push(`${label} ${e.message}`));
       await page.setViewport({ width, height, deviceScaleFactor: 1, isMobile: touch, hasTouch: touch });
+      // 固定從英文開場再切中文：結果不隨這台電腦的語言改變，也量得到切換語言後沒跟著更新的版面
+      await page.evaluateOnNewDocument(() => { Object.defineProperty(navigator, 'language', { get: () => 'en-US' }); Object.defineProperty(navigator, 'languages', { get: () => ['en-US'] }); });
       await page.goto(pathToFileURL(file).href, { waitUntil: 'load' });
       await page.waitForFunction(() => !!window.PixelQuotaTest, { timeout: 15000 });
       await page.addStyleTag({ content: '*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto!important}' });
